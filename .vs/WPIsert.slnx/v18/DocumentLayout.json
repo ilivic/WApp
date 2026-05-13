@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ilivic\\Desktop\\WPIsert\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|c:\\users\\ilivic\\desktop\\wpisert\\wpisert\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|solutionrelative:wpisert\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|c:\\users\\ilivic\\desktop\\wpisert\\wpisert\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|solutionrelative:wpisert\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|c:\\users\\ilivic\\desktop\\wpisert\\wpisert\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|solutionrelative:wpisert\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|c:\\users\\ilivic\\desktop\\wpisert\\wpisert\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|solutionrelative:wpisert\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|c:\\users\\ilivic\\desktop\\wpisert\\wpisert\\views\\home\\viewuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|solutionrelative:wpisert\\views\\home\\viewuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|c:\\users\\ilivic\\desktop\\wpisert\\wpisert\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|solutionrelative:wpisert\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|c:\\users\\ilivic\\desktop\\wpisert\\wpisert\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{13DAED6C-AFB3-DE0D-788D-E154FD2DE5E4}|WPIsert\\WPIsert.csproj|solutionrelative:wpisert\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WPIsert\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WPIsert\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T06:38:14.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\ViewUser.cshtml",
+              "RelativeDocumentMoniker": "WPIsert\\Views\\Home\\ViewUser.cshtml",
+              "ToolTip": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\ViewUser.cshtml",
+              "RelativeToolTip": "WPIsert\\Views\\Home\\ViewUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T06:42:26.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "WPIsert\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "WPIsert\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T06:42:09.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WPIsert\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WPIsert\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-13T06:37:27.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WPIsert\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WPIsert\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T05:55:14.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WPIsert\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WPIsert\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T13:26:23.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WPIsert\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ilivic\\Desktop\\WPIsert\\WPIsert\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WPIsert\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T13:05:07.356Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Перечень пользователей";
+}
+@using static WPIsert.Controllers.HomeController
+@{
+    <table class="table-bordered">
+    <tr>
+            <td>
+            Имя
+            </td>
+            <td>
+            Фамилия
+            </td>
+    </tr>
+    @foreach (var Item in UserList)
+        {
+        <tr>
+            <td>
+                @Item.Name
+            </td>
+            <td>
+                @Item.SurName
+            </td>
+        </tr>
+        }
+    </table>
+}
